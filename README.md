@@ -300,14 +300,13 @@ AI is applied in a **practical and lightweight manner**:
 
 ---
 
-## **13. Technology Stack**
+## **13. Technology Stack*
 
-* **Frontend:** React
-* **Backend:** Node.js / Spring Boot
-* **Database:** MongoDB
-* **APIs:** Weather & AQI APIs
-* **Payments:** Razorpay (Test Mode)
-
+- Frontend: HTML, CSS (Lightweight UI)
+- Backend: Node.js (Serverless Functions)
+- Deployment: Vercel
+- APIs: Simulated environmental and disruption signals (Weather, AQI, downtime)
+- AI Logic: Weighted scoring model for dynamic pricing and risk prediction
 ---
 
 ## **14. Development Roadmap**
