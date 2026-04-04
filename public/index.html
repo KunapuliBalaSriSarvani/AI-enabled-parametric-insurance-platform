@@ -94,7 +94,11 @@ AI-powered, explainable insurance with predictive risk modeling
 <h3>Dashboard</h3>
 
 <label>User ID</label><br>
-<input id="uid" placeholder="Enter your ID"><br><br>
+<input id="uid" placeholder="Auto-filled after registration"><br>
+
+<p style="font-size:12px;color:gray;">
+User ID will be auto-filled after registration
+</p>
 
 <button onclick="premium()">Check AI Premium</button>
 <button onclick="claim()">Auto Claim</button>
@@ -105,7 +109,7 @@ AI-powered, explainable insurance with predictive risk modeling
 
 <script>
 
-// DISPLAY FUNCTION (IMPROVED UI)
+// DISPLAY FUNCTION
 function display(data) {
     let html = "<h3>AI Decision</h3>";
 
@@ -144,7 +148,7 @@ function display(data) {
     document.getElementById("output").innerHTML = html;
 }
 
-// REGISTER
+// REGISTER (FIXED AUTO ID)
 async function register() {
     let r = await fetch("/api/register", {
         method:"POST",
@@ -158,6 +162,12 @@ async function register() {
     });
 
     let data = await r.json();
+
+    // 🔥 AUTO-FILL USER ID (IMPORTANT FIX)
+    if (data.user && data.user.id) {
+        document.getElementById("uid").value = data.user.id;
+    }
+
     display(data);
 }
 
