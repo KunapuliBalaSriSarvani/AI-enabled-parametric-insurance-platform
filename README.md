@@ -1,3 +1,83 @@
+# RiskSense AI – Explainable Parametric Insurance for Gig Workers
+
+##  Live Demo
+https://risksense-ai.vercel.app/
+
+##  Demo Video
+https://youtube.com/shorts/lgeqYApUk1Y?si=WQaqdXPcvO0tFpwE
+
+##  Repository Structure
+- Phase 1: Concept Design (Parametric Insurance Logic)
+- Phase 2: Implementation (AI + Automation + Deployment)
+
+---
+
+##  Phase 2 Implementation Overview
+
+In Phase 2, we transformed our conceptual parametric insurance model into a fully functional system with real-time automation and AI-driven decision-making.
+
+### Key Functional Modules
+
+- **User Registration**
+  - Users can quickly register with basic inputs such as income, work shift, and zone.
+
+- **Dynamic Premium Calculation**
+  - Premium is calculated using a weighted AI model based on:
+    - Temperature
+    - Rainfall
+    - AQI
+    - Work shift
+    - Zone risk
+
+- **Explainable AI**
+  - The system clearly shows reasons behind premium calculation.
+
+- **Predictive Risk Modeling**
+  - Displays next week's risk level (Low, Medium, High).
+
+- **Automated Triggers**
+  - System detects disruptions such as:
+    - Heavy rainfall
+    - Extreme temperature
+    - High AQI
+    - App downtime
+    - Curfew
+
+- **Zero-Touch Claims**
+  - No manual claim process.
+  - Payouts are automatically triggered based on conditions.
+
+---
+
+##  System Architecture
+
+- **Frontend:** HTML, CSS (Lightweight UI)
+- **Backend:** Node.js (Serverless functions)
+- **Deployment:** Vercel
+- **AI Logic:** Rule-based + weighted scoring model
+
+---
+
+##  What Makes This Unique
+
+- Combines **parametric insurance + AI + automation**
+- Provides **explainable pricing**
+- Includes **predictive insights**
+- Eliminates friction with **zero-touch claims**
+- Designed specifically for **gig workers**
+
+---
+
+
+
+
+
+
+
+
+
+
+
 # **AI-Enabled Parametric Insurance Platform**
 
 ---
